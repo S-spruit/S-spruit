@@ -36,8 +36,8 @@ I am currently maintaining a Webshop for a stairlift company and i've become a s
 
 ### Projects i've worked on in the past and will work on in the future
 - Multiple variations of my own programming language, Scrap (repositories are not available on this account. will make a new one in the future.)
-- My own TTRPG + an api for a future character builder
-- Maybe, if i continue this idea, a duolingo-like app to learn dutch dialects!
+- My own TTRPG + an api for a future character builder (until i realised my own TTRPG was very unbalanced and biased to making evil characters)
+- A lot of unfinished projects in the Lizard Wizard branding, including an unfinished OS kernel, an unfinished RAW editor and an unfinished 3d editor.
 
 
 ### Want to know more?
@@ -47,6 +47,8 @@ You can mail to sneezer2005@gmail.com, which is one of my many different mails. 
 ### More useless info:
 - I love Alfa Romeo's
 - I've become addicted to D&D and Daggerheart so you better get used to me talking about it
+- I've picked up photography as a hobby
+- probably autistic
 
 
 Goodbye and have a nice day!
